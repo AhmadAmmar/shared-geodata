@@ -42,3 +42,6 @@ karakoram = regions[(regions.level == "division") & (regions.parent == "Karakora
 ```
 
 `tools/build_catalogue.py` rebuilds the files from the originals. The Earth Engine scripts are in [earth-engine-code](https://github.com/AhmadAmmar/earth-engine-code).
+
+## Known issue (2026-11-15)
+`data/pakistan/edited/azad_jammu_kashmir_outline.geojson` is not AJK: it covers all of Jammu and Kashmir and Ladakh (115,879 km2, 73.4-79.3 E). For AJK use the "Azad Kashmir" feature of `data/pakistan/wfp_2022/pakistan_adm1_provinces_wfp_2022.geojson` (11,416 km2). The file is kept unchanged because other work may reference it.
