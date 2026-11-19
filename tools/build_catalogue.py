@@ -42,6 +42,7 @@ for f, n in (("strict", "strict"), ("balanced", "balanced"), ("balanced_contig",
 
 
 def main():
+    """Reproject each catalogue layer (ITEMS) to WGS84, write it under its new name and record a catalogue row."""
     rows = []
     for src, new, source in ITEMS:
         g = gpd.read_file(src)

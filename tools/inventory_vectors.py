@@ -13,6 +13,8 @@ EXT = {".shp", ".geojson", ".topojson", ".gpkg", ".kml"}
 
 
 def main(out, *folders):
+    """List every vector file in the folders with size, hash, feature count, geometry type, CRS, bounds
+    and fields, and write the table to out."""
     rows = []
     for folder in folders:
         for p in sorted(Path(folder).rglob("*")):
