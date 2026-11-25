@@ -1,0 +1,11 @@
+name,lon,lat,river,status_2026,mw,height_m,in_global_dam_watch_v1,position_source,status_source,note
+Tarbela Dam,72.692,34.086,Indus,operating; T-5 extension works flooded 9 Nov 2026,4888,143,yes,OpenStreetMap (substation at the powerhouse),WAPDA statement via Arab News and The Nation 10 Nov 2026; SANDRP 13 Nov 2026,cofferdam of T-5 collapsed 2025; rock mass collapse in T-5 connecting tunnel 2026; releases raised from 55000 to 144200 cusecs
+Neelum-Jhelum intake (Nauseri),73.718,34.397,Neelum,shut since May 2024,969,,no,OpenStreetMap (Neelum-Jhelum Dam),WAPDA to Senate committee 11 Jul 2026 (Geo; Profit),headrace tunnel collapse; offline until at least March 2028; diverts the Neelum through about 32 km of tunnel
+Neelum-Jhelum powerhouse (Chattar Kalas),73.511,34.196,Jhelum,shut since May 2024,969,,no,OpenStreetMap (Neelum-Jhelum Hydropower Station),as above,water returns to the Jhelum here
+Diamer-Bhasha Dam,73.738,35.522,Indus,under construction,4500,272,no,OpenStreetMap (Diamer-Bhasha Dam; height 272 m),Dawn Feb 2025 and Apr 2026; The News Mar 2026,full supply level 1160 m (WAPDA); more than 4200 families affected; 37051 petroglyphs on 5928 rocks to be flooded (Hauptmann to Dawn)
+Dasu Dam,73.198,35.326,Indus,under construction,2160,,no,OpenStreetMap (Dasu Dam; Dasu hydroelectric plant 2160 MW),OpenStreetMap construction tag,
+Mohmand Dam,71.540,34.354,Swat,under construction,800,,no,OpenStreetMap (Mohmand Dam),OpenStreetMap construction tag,
+Karot Dam,73.610,33.603,Jhelum,operating (2022),720,95.5,no,OpenStreetMap (Karot Dam),OpenStreetMap,CPEC project
+Suki Kinari Dam,73.555,34.846,Kunhar,operating (2024),884,54.5,no,OpenStreetMap (Suki Kinari Hydropower Project Dam),OpenStreetMap,
+Patrind Dam,73.429,34.342,Kunhar,operating (2017),147,26,no,OpenStreetMap (Patrind Dam),OpenStreetMap,
+Golen Gol,71.958,35.950,Golen Gol,operating,106,,no,OpenStreetMap (Golen Gol Hydropower Project),OpenStreetMap,
